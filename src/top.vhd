@@ -34,7 +34,7 @@ architecture arch of top is
     signal inicio : std_logic;
     --prescaler
     signal preload : std_logic_vector (23 downto 0);
-    constant divisor : integer := 12000000;
+    constant divisor : integer := 12000000/6;
 
 begin
  U1: entity prescaler 

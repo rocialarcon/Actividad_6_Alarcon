@@ -158,7 +158,7 @@ begin
     recarga <= t_10s;
     inicio <= '1';
     if listo then
-        est_sig <= emer_2;
+        est_sig <= emer_1;
     end if ;
     when others =>
     est_sig <= verde_1;

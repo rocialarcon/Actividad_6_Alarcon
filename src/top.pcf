@@ -9,20 +9,16 @@ set_io emergencia_2 21 # 4
 set_io nreset 11 # 0
 
 # Display de siete segmentos
-set_io cruce_peaton_b 124 # dp
-set_io cruce_peaton_a 134 # g
+
 set_io amarillo_1 129 # f
 set_io verde_1 135 # e
-set_io rojo_1 130 # d
+set_io rojo_2 130 # d
 set_io amarillo_2 128 # c
 set_io verde_2 122 # b
-set_io rojo_2 125 # a
+set_io rojo_1 125 # a
 
 # LEDS
-set_io confirmacion_peaton_a 4
-set_io confirmacion_peaton_b 3
-set_io confirmacion_emergencia_a 2
-set_io confirmacion_emergencia_b 1
+
 
 # Reloj 12 MHz
 set_io clk 94
